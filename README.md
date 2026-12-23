@@ -102,6 +102,8 @@ This document includes detailed comparisons of:
 
 - [aquaPI](https://github.com/schwabix-1311/aquaPI) - Modular aquarium controller for Raspberry Pi with web interface for monitoring and control.
 
+- [Heliarch](https://github.com/MadeinTaly/Heliarch) - Open specification (draft) for ESP32 and ESP8266 controllers for lighting, temperature, dosing and top-off, described in a single YAML profile, with a control app and a 3D simulator in the browser.
+
 - [Marine Assistant](https://github.com/marine-assistant/Marineassistant) - Smart aquarium controller designed for reef tanks with local Home Assistant integration, no cloud required.
 
 - [OctoRelay](https://github.com/borisbu/OctoRelay) - OctoPrint/OctoPi plugin to control relays, allowing users to control GPIO pins of Raspberry Pi for switching relays and indicating their states, with support for up to 8 relays.
