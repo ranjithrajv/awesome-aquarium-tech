@@ -38,6 +38,8 @@ To improve consistency and help users make informed decisions, all project entri
 
 ## AI/ML-Powered Solutions
 
+- [Shoalgaze](https://github.com/MadeinTaly/Shoalgaze) - Android camera server for USB PTZ cameras that streams the tanks to a browser, follows a fish you tap (Rockchip NPU required) and keeps an experimental roll call of who lives where. The fish detection model is not included.
+
 - [Smart Fish Tank Monitoring System](https://github.com/IT21179280/SMART-FISH-TANK-MONITORING-SYSTEM) - IoT-based system using ESP32-CAM with custom-trained YOLOv8 models for fish species identification, pregnant fish detection, and automated environment control.
 
 - [Smart Aquarium IoT Analytics Platform](https://github.com/YasinduKaveesha/smart-aquarium-iot-analytics-platform) - Adaptive AI-driven IoT monitoring platform with SARIMA forecasting, Isolation Forest anomaly detection, and fuzzy Water Quality Index scoring.
